@@ -1,0 +1,39 @@
+# New Orleans Bar Crawl
+# Author: Morgan Lyon
+16
+0: The Library: A 6 story building full of books and sad students
+1: The Boot: A classic Tulane bar with muddy floors and watered down liquor
+2: The Palms: A dark lit bar with a stage and a stripper pole
+3: Bruno's: A sports bar that offers $5 bottles of wine on Wednesday's, they have two pool tables - which each are missing a few balls
+4: Redd's: A sports bar with an awesome pool table, there is always an old man playing with the slots machines
+5: Snake & Jake's: A Christmas dive bar with a spacey patio where there is sometimes live music
+6: Cooter Brown's: A sport's bar that has a great shrimp po-boy, they host trivia on Wednesdays
+7: Oak & Ale: Wine bar with the best happy hour deals, there are lots of pink chairs
+8: Gasa Gasa: Music venue with a bar and lots of murals on the walls
+9: Fat Harry's: Classic New Orleans tavern, great for people watching during Mardi Gras
+10: F&M's: Late night bar with a disco ball and a huge patio
+11: Tchoup Yard: Outdoor patio bar that serves frozen french 75s
+12: The Sazerac Bar: Historic bar home to the sazerac cocktail
+13: Pat O'Briens: Famous new orleans bar with a piano room, home to the hurricane
+14: Bourbon Heat: Bar with a large balcony right on bourbon street
+15: The Spotted Cat: Bar with live bands almost every night
+# Room Exits: a room ID followed by the exits from that room
+# The exits are given for cardinal directions: West, North, East, South
+# -1 indicates there is no exit for that direction
+#    W   N   E   S
+0:   1: -1:  8:  2
+1:  -1: -1:  0:  3
+2:   3:  0:  9: -1
+3:   4:  1:  2:  5
+4:   7: -1:  3:  6
+5:   6:  3: -1: -1
+6:  -1:  4:  5: -1
+7:  -1: -1:  4: -1
+8:   0: -1: -1:  9
+9:   2:  8: 12: 10
+10: -1:  9: 11: -1
+11: 10: 12: -1: -1
+12:  9: -1: 13: 11
+13: 12: 14: 15: -1
+14: -1: -1: -1: 13
+15: 13: -1: -1: -1
